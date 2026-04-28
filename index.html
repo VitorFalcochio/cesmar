@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cesmar — Cestas básicas prontas com qualidade, economia e entrega em até 24h para sua família ou empresa em São Paulo e região.">
+    <title>Cesmar | Cestas Básicas com Qualidade e Entrega Rápida</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <!-- Fonts (não-bloqueante) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Lato:wght@300;400;700&display=swap">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Lato:wght@300;400;700&display=swap"></noscript>
+    <!-- Open Graph / Compartilhamento social -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cesmar.com.br/">
+    <meta property="og:title" content="Cesmar | Cestas Básicas com Qualidade e Entrega Rápida">
+    <meta property="og:description" content="Cestas básicas prontas com qualidade, economia e entrega em até 24h para sua família ou empresa em São Paulo e região.">
+    <meta property="og:image" content="https://cesmar.com.br/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cesmar | Cestas Básicas com Qualidade e Entrega Rápida">
+    <meta name="twitter:description" content="Cestas básicas prontas com qualidade, economia e entrega em até 24h para sua família ou empresa em São Paulo e região.">
+    <!-- Schema.org: LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Cesmar Cestas Básicas",
+      "description": "Cestas básicas prontas com qualidade, economia e entrega rápida para sua família ou empresa.",
+      "url": "https://cesmar.com.br",
+      "telephone": "+5517996199450",
+      "email": "contato@cesmar.com.br",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "São Paulo",
+        "addressRegion": "SP",
+        "addressCountry": "BR"
+      },
+      "openingHours": "Mo-Sa 08:00-18:00",
+      "priceRange": "R$79 - R$350",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "1200"
+      }
+    }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ==================== ANNOUNCEMENT BAR ==================== -->
+<div class="ann-bar" id="annBar">
+    <div class="container ann-bar__inner">
+        <div class="ann-bar__items">
+            <span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                Entrega em até 24h
+            </span>
+            <span class="ann-dot"></span>
+            <span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                Cestas prontas e montadas
+            </span>
+            <span class="ann-dot"></span>
+            <span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                Frete grátis acima de R$&nbsp;200
+            </span>
+            <span class="ann-dot"></span>
+            <span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                Seg a Sáb · 8h–18h
+            </span>
+        </div>
+        <button class="ann-bar__close" id="annClose" aria-label="Fechar aviso">&#x2715;</button>
+    </div>
+</div>
+
+<!-- ==================== HEADER ==================== -->
+<header class="header" id="mainHeader">
+    <div class="container header__inner">
+
+        <!-- Logo -->
+        <a href="#home" class="logo" aria-label="Cesmar — Página inicial">
+            <div class="logo__icon">
+                <!-- Símbolo Cesmar: forma C + onda verde + cesta dourada -->
+                <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- C shape em navy principal -->
+                    <path d="M35 21C35 28.732 28.732 35 21 35C13.268 35 7 28.732 7 21C7 13.268 13.268 7 21 7C25.2 7 28.98 8.86 31.56 11.8" stroke="#0B2A4A" stroke-width="6.5" stroke-linecap="round" fill="none"/>
+                    <!-- Onda verde -->
+                    <path d="M12 27 Q16 22 21 25 Q26 28 30 23" stroke="#2d6a42" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- Alça da cesta (dourado) -->
+                    <path d="M17.5 22.5 Q17.5 18 21 18 Q24.5 18 24.5 22.5" stroke="#d4a017" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+                    <!-- Aro da cesta -->
+                    <rect x="15.5" y="21.5" width="11" height="2" rx="1" fill="#d4a017"/>
+                    <!-- Corpo da cesta -->
+                    <path d="M16 23.5 L17.2 28.5 H24.8 L26 23.5 Z" fill="#d4a017"/>
+                </svg>
+            </div>
+            <div class="logo__text">
+                <span class="logo__name">Cesmar</span>
+                <span class="logo__tagline">Cestas Básicas</span>
+            </div>
+        </a>
+
+        <!-- Actions -->
+        <div class="header__actions">
+            <span class="header-trust">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                Compra 100% Segura
+            </span>
+            <a href="https://wa.me/5517996199450" class="btn-wa" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                <span>WhatsApp</span>
+            </a>
+            <button class="cart-btn" id="cartBtn" aria-label="Carrinho">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="main-nav" id="mainNav">
+        <div class="container nav__inner">
+            <ul class="nav__list" role="list">
+                <li><a href="#home" class="nav__link">Início</a></li>
+                <li><a href="#monte-sua-cesta" class="nav__link">Monte sua Cesta</a></li>
+                <li><a href="#diferenciais" class="nav__link">Por que a Cesmar</a></li>
+                <li><a href="#empresas" class="nav__link">Para Empresas</a></li>
+                <li><a href="#entrega" class="nav__link">Entrega</a></li>
+                <li><a href="#depoimentos" class="nav__link">Depoimentos</a></li>
+                <li><a href="#contato" class="nav__link">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<!-- ==================== HERO ==================== -->
+<section class="hero" id="home">
+    <div class="hero__bg-shapes">
+        <div class="hero__shape hero__shape--1"></div>
+        <div class="hero__shape hero__shape--2"></div>
+        <div class="hero__shape hero__shape--3"></div>
+    </div>
+    <div class="container hero__inner">
+        <div class="hero__content" data-animate="fade-up">
+            <div class="hero__badge">
+                <span class="pulse-dot"></span>
+                Entrega disponível na sua região
+            </div>
+            <h1 class="hero__title">
+                Qualidade direto<br>
+                <em class="hero__title--highlight">na sua mesa</em> <br>
+                sem abrir mão de nada.
+            </h1>
+            <p class="hero__subtitle">
+                Mais de 1.200 famílias e empresas já escolheram a Cesmar. Itens selecionados, preço justo e entrega em até 24 horas — <strong style="color:rgba(255,255,255,.9)">qualidade que abastece</strong>, confiança que fica.
+            </p>
+            <div class="hero__actions">
+                <a href="#monte-sua-cesta" class="btn btn--primary btn--lg">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                    Montar minha cesta
+                </a>
+                <a href="#diferenciais" class="btn btn--ghost btn--lg">
+                    Por que a Cesmar
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+            <div class="hero__trust">
+                <div class="trust-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#22C55E"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    +1.200 clientes
+                </div>
+                <div class="trust-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#22C55E"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    Entrega garantida
+                </div>
+                <div class="trust-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#22C55E"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    Itens selecionados
+                </div>
+                <div class="trust-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#22C55E"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    Sem taxa de entrega*
+                </div>
+            </div>
+        </div>
+
+        <div class="hero__visual" data-animate="fade-left">
+            <div class="hero-illustration">
+                <div class="hero-illustration__glow"></div>
+                <svg class="hero-basket" viewBox="0 0 360 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- shadow -->
+                    <ellipse cx="180" cy="326" rx="110" ry="12" fill="rgba(0,0,0,0.18)"/>
+                    <!-- basket body -->
+                    <path d="M55 165 L72 308 L288 308 L305 165 Z" fill="#C8924A" rx="4"/>
+                    <!-- weave horizontal -->
+                    <line x1="62" y1="190" x2="298" y2="190" stroke="#9B6830" stroke-width="2" opacity="0.55"/>
+                    <line x1="60" y1="215" x2="300" y2="215" stroke="#9B6830" stroke-width="2" opacity="0.55"/>
+                    <line x1="58" y1="240" x2="302" y2="240" stroke="#9B6830" stroke-width="2" opacity="0.55"/>
+                    <line x1="57" y1="265" x2="303" y2="265" stroke="#9B6830" stroke-width="2" opacity="0.55"/>
+                    <line x1="57" y1="288" x2="303" y2="288" stroke="#9B6830" stroke-width="2" opacity="0.55"/>
+                    <!-- weave vertical -->
+                    <line x1="95" y1="165" x2="90" y2="308" stroke="#9B6830" stroke-width="1.5" opacity="0.4"/>
+                    <line x1="125" y1="165" x2="122" y2="308" stroke="#9B6830" stroke-width="1.5" opacity="0.4"/>
+                    <line x1="155" y1="165" x2="155" y2="308" stroke="#9B6830" stroke-width="1.5" opacity="0.4"/>
+                    <line x1="185" y1="165" x2="185" y2="308" stroke="#9B6830" stroke-width="1.5" opacity="0.4"/>
+                    <line x1="215" y1="165" x2="218" y2="308" stroke="#9B6830" stroke-width="1.5" opacity="0.4"/>
+                    <line x1="245" y1="165" x2="250" y2="308" stroke="#9B6830" stroke-width="1.5" opacity="0.4"/>
+                    <line x1="275" y1="165" x2="282" y2="308" stroke="#9B6830" stroke-width="1.5" opacity="0.4"/>
+                    <!-- basket rim -->
+                    <rect x="44" y="155" width="272" height="22" rx="11" fill="#D4A058"/>
+                    <!-- handle -->
+                    <path d="M100 162 Q100 82 180 82 Q260 82 260 162" stroke="#C8924A" stroke-width="16" fill="none" stroke-linecap="round"/>
+                    <path d="M100 162 Q100 82 180 82 Q260 82 260 162" stroke="#E8B870" stroke-width="8" fill="none" stroke-linecap="round"/>
+                    <!-- oil bottle -->
+                    <rect x="80" y="110" width="30" height="62" rx="4" fill="#E8C840"/>
+                    <rect x="86" y="103" width="18" height="12" rx="3" fill="#C8A020"/>
+                    <rect x="90" y="97" width="10" height="9" rx="2" fill="#A88010"/>
+                    <rect x="83" y="140" width="24" height="2" rx="1" fill="#C8A020" opacity="0.5"/>
+                    <text x="95" y="133" font-size="7.5" fill="#806010" text-anchor="middle" font-family="sans-serif" font-weight="700">ÓLEO</text>
+                    <!-- rice bag -->
+                    <rect x="127" y="100" width="44" height="68" rx="5" fill="#F5EDD8"/>
+                    <rect x="127" y="118" width="44" height="1.5" fill="#E0D0B0"/>
+                    <rect x="127" y="128" width="44" height="1.5" fill="#E0D0B0"/>
+                    <text x="149" y="115" font-size="7" fill="#6B4C2A" text-anchor="middle" font-family="sans-serif" font-weight="800">ARROZ</text>
+                    <text x="149" y="126" font-size="10" fill="#4A3418" text-anchor="middle" font-family="sans-serif" font-weight="700">5kg</text>
+                    <text x="149" y="145" font-size="6" fill="#9B7A50" text-anchor="middle" font-family="sans-serif">Tipo 1</text>
+                    <!-- coffee can -->
+                    <rect x="188" y="106" width="34" height="62" rx="7" fill="#5C3218"/>
+                    <rect x="188" y="106" width="34" height="18" rx="7" fill="#7A4228"/>
+                    <ellipse cx="205" cy="106" rx="17" ry="5" fill="#6B3820"/>
+                    <text x="205" y="122" font-size="7" fill="#FFD700" text-anchor="middle" font-family="sans-serif" font-weight="800">CAFÉ</text>
+                    <text x="205" y="132" font-size="6" fill="#F0C860" text-anchor="middle" font-family="sans-serif">Premium</text>
+                    <!-- beans bag -->
+                    <ellipse cx="256" cy="148" rx="26" ry="30" fill="#7A4A28"/>
+                    <ellipse cx="256" cy="135" rx="22" ry="10" fill="#8B5A38"/>
+                    <text x="256" y="150" font-size="7" fill="#F0C880" text-anchor="middle" font-family="sans-serif" font-weight="700">FEIJÃO</text>
+                    <text x="256" y="161" font-size="6" fill="#E0B870" text-anchor="middle" font-family="sans-serif">1kg</text>
+                    <!-- pasta box -->
+                    <rect x="54" y="112" width="22" height="58" rx="3" fill="#E04820"/>
+                    <rect x="54" y="112" width="22" height="15" rx="3" fill="#C03810"/>
+                    <text x="65" y="138" font-size="6.5" fill="white" text-anchor="middle" font-family="sans-serif" font-weight="700" writing-mode="vertical-rl" transform="translate(0,0)">MASSA</text>
+                    <!-- sugar bag -->
+                    <rect x="292" y="120" width="22" height="52" rx="3" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
+                    <text x="303" y="148" font-size="6" fill="#444" text-anchor="middle" font-family="sans-serif" font-weight="700">AÇÚCAR</text>
+                </svg>
+                <!-- Floating cards -->
+                <div class="float-card float-card--1">
+                    <div class="float-card__icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#F4B400"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <span class="float-card__number">4.9</span>
+                    <span class="float-card__label">Avaliação média</span>
+                </div>
+                <div class="float-card float-card--2">
+                    <div class="float-card__icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22C55E" stroke-width="2.5" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <span class="float-card__number">+1.200</span>
+                    <span class="float-card__label">Clientes atendidos</span>
+                </div>
+                <div class="float-card float-card--3">
+                    <div class="float-card__icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A3558" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <span class="float-card__number">24h</span>
+                    <span class="float-card__label">Tempo de entrega</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== MONTE SUA CESTA ==================== -->
+<section class="custom-basket section" id="monte-sua-cesta">
+    <div class="container">
+        <div class="cb-teaser">
+            <div class="cb-teaser__content">
+                <div class="section-badge section-badge--green">Novidade</div>
+                <h2 class="section-title">Monte sua Cesta<br>em uma janela dedicada</h2>
+                <p class="section-subtitle">Abra o montador completo em uma experiência focada, com catálogo, resumo da cesta e desconto progressivo sem poluir a página principal.</p>
+                <div class="cb-teaser__actions">
+                    <button class="btn btn--primary btn--lg" type="button" id="openCustomBasket">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                        Abrir montador da cesta
+                    </button>
+                    <span class="cb-teaser__hint">Catálogo completo, busca por item e total em tempo real.</span>
+                </div>
+            </div>
+            <div class="cb-teaser__preview" aria-hidden="true">
+                <div class="cb-preview-card cb-preview-card--summary">
+                    <span class="cb-preview-card__eyebrow">Resumo</span>
+                    <strong>Minha cesta</strong>
+                    <span>Itens escolhidos e desconto aplicados em uma lateral fixa.</span>
+                </div>
+                <div class="cb-preview-card cb-preview-card--catalog">
+                    <span class="cb-preview-card__eyebrow">Catálogo</span>
+                    <strong>Busca rápida</strong>
+                    <span>Filtre por categoria e monte tudo sem sair da janela.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== DIFFERENTIALS SECTION ==================== -->
+<section class="differentials section" id="diferenciais">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-badge">Por que a Cesmar</div>
+            <h2 class="section-title">Qualidade e confiança em<br>cada cesta entregue</h2>
+        </div>
+        <div class="differentials__grid">
+            <div class="diff-card" data-animate="fade-up">
+                <div class="diff-card__icon diff-card__icon--yellow">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <h3>Qualidade garantida</h3>
+                <p>Cada item é selecionado com rigor. Produtos de marcas confiáveis, dentro da validade e em perfeito estado.</p>
+            </div>
+            <div class="diff-card" data-animate="fade-up" style="--delay: 0.1s">
+                <div class="diff-card__icon diff-card__icon--blue">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <h3>Entrega em até 24h</h3>
+                <p>Pedidos feitos até as 14h são entregues no dia seguinte. Agilidade e pontualidade que você pode confiar.</p>
+            </div>
+            <div class="diff-card" data-animate="fade-up" style="--delay: 0.2s">
+                <div class="diff-card__icon diff-card__icon--green">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                </div>
+                <h3>Preço justo</h3>
+                <p>Compramos direto dos fornecedores e repassamos a você o melhor preço, sem margem abusiva.</p>
+            </div>
+            <div class="diff-card" data-animate="fade-up" style="--delay: 0.3s">
+                <div class="diff-card__icon diff-card__icon--red">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </div>
+                <h3>Montadas com cuidado</h3>
+                <p>Cada cesta é preparada manualmente com atenção. Entregamos mais do que produtos — entregamos cuidado.</p>
+            </div>
+            <div class="diff-card" data-animate="fade-up" style="--delay: 0.4s">
+                <div class="diff-card__icon diff-card__icon--purple">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <h3>Atendimento humano</h3>
+                <p>Fale direto com nossa equipe no WhatsApp. Pessoas reais para resolver tudo rapidinho.</p>
+            </div>
+            <div class="diff-card" data-animate="fade-up" style="--delay: 0.5s">
+                <div class="diff-card__icon diff-card__icon--teal">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                </div>
+                <h3>Praticidade total</h3>
+                <p>Compre pelo site ou WhatsApp, escolha a cesta e receba em casa. Sem complicação, sem fila.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== STATS BANNER ==================== -->
+<section class="stats-banner">
+    <div class="container">
+        <div class="stats-banner__grid">
+            <div class="stat-item" data-animate="fade-up">
+                <span class="stat-number">1.200+</span>
+                <span class="stat-label">Clientes atendidos</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item" data-animate="fade-up" style="--delay: 0.1s">
+                <span class="stat-number">4.9★</span>
+                <span class="stat-label">Avaliação média</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item" data-animate="fade-up" style="--delay: 0.2s">
+                <span class="stat-number">24h</span>
+                <span class="stat-label">Entrega garantida</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item" data-animate="fade-up" style="--delay: 0.3s">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Satisfação garantida</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== BUSINESS SECTION ==================== -->
+<section class="business-section section" id="empresas">
+    <div class="container business-section__inner">
+        <div class="business-section__content" data-animate="fade-right">
+            <div class="section-badge section-badge--blue">Para empresas</div>
+            <h2 class="section-title text-left">Sua empresa também<br>pode contar com a Cesmar</h2>
+            <p class="section-text">
+                Soluções completas para benefícios a funcionários, ações sociais e pedidos recorrentes. Preços especiais por volume e atendimento dedicado.
+            </p>
+            <div class="business-features">
+                <div class="biz-feature">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F4B400" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Pedidos a partir de 10 unidades</span>
+                </div>
+                <div class="biz-feature">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F4B400" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Preços especiais por volume</span>
+                </div>
+                <div class="biz-feature">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F4B400" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Entrega agendada e recorrente</span>
+                </div>
+                <div class="biz-feature">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F4B400" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Personalização de itens</span>
+                </div>
+                <div class="biz-feature">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F4B400" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Nota fiscal e faturamento</span>
+                </div>
+                <div class="biz-feature">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F4B400" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Gerente de conta dedicado</span>
+                </div>
+            </div>
+            <div class="business-actions">
+                <a href="https://wa.me/5517996199450?text=Olá!%20Gostaria%20de%20informações%20sobre%20pedidos%20empresariais%20da%20Cesmar." class="btn btn--primary" target="_blank" rel="noopener">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    Solicitar pedido empresarial
+                </a>
+                <a href="tel:+5517996199450" class="btn btn--outline">
+                    Ligar agora
+                </a>
+            </div>
+        </div>
+        <div class="business-section__visual" data-animate="fade-left">
+            <div class="biz-card">
+                <div class="biz-card__header">
+                    <span class="biz-card__badge">PLANO EMPRESARIAL</span>
+                    <span class="biz-card__discount">Até -20% no volume</span>
+                </div>
+                <div class="biz-card__price">
+                    <span class="biz-card__from">a partir de</span>
+                    <div class="biz-card__amount">
+                        <span class="biz-card__currency">R$</span>
+                        <span class="biz-card__value">79,90</span>
+                    </div>
+                    <span class="biz-card__unit">por cesta</span>
+                </div>
+                <div class="biz-card__min">Pedido mínimo: 10 unidades</div>
+                <div class="biz-card__features">
+                    <div class="biz-f-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                        Entrega em até 48h
+                    </div>
+                    <div class="biz-f-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                        Nota fiscal incluída
+                    </div>
+                    <div class="biz-f-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+                        Pedidos recorrentes
+                    </div>
+                    <div class="biz-f-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                        Atendimento dedicado
+                    </div>
+                    <div class="biz-f-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+                        Personalização disponível
+                    </div>
+                </div>
+                <div class="biz-card__companies">
+                    <span class="biz-cc-label">Empresas que confiam:</span>
+                    <div class="biz-cc-row">
+                        <div class="co-avatar">A</div>
+                        <div class="co-avatar" style="background:#2C4A72">B</div>
+                        <div class="co-avatar" style="background:#22A06B">C</div>
+                        <div class="co-avatar" style="background:#9333EA">D</div>
+                        <span class="biz-cc-more">+48 empresas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== TESTIMONIALS SECTION ==================== -->
+<section class="testimonials section" id="depoimentos">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-badge">Depoimentos</div>
+            <h2 class="section-title">O que nossos clientes dizem</h2>
+            <p class="section-subtitle">Mais de 1.200 famílias e empresas confiam na Cesmar. Veja o que eles falam.</p>
+        </div>
+        <div class="testimonials__grid">
+            <div class="testi-card" data-animate="fade-up">
+                <div class="testi-card__stars">★★★★★</div>
+                <p class="testi-card__text">"Compro toda semana e nunca me decepcionei. Os itens são de ótima qualidade e a entrega é sempre pontual. Recomendo muito!"</p>
+                <div class="testi-card__author">
+                    <div class="author-av" style="background: linear-gradient(135deg,#F4B400,#D4A000)">MS</div>
+                    <div class="author-info">
+                        <strong>Maria Silva</strong>
+                        <span>Cliente há 8 meses · São Paulo/SP</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testi-card" data-animate="fade-up" style="--delay: 0.1s">
+                <div class="testi-card__stars">★★★★★</div>
+                <p class="testi-card__text">"Para nossa empresa é perfeito. Fazemos pedidos mensais de 30 cestas e sempre recebemos no prazo. Atendimento impecável!"</p>
+                <div class="testi-card__author">
+                    <div class="author-av" style="background: linear-gradient(135deg,#2C4A72,#1A3558)">RO</div>
+                    <div class="author-info">
+                        <strong>Ricardo Oliveira</strong>
+                        <span>Empresa · Guarulhos/SP</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testi-card" data-animate="fade-up" style="--delay: 0.2s">
+                <div class="testi-card__stars">★★★★★</div>
+                <p class="testi-card__text">"Preço justo, itens completos e atendimento incrível. Quando tive uma dúvida, me responderam em minutos pelo WhatsApp. 10/10!"</p>
+                <div class="testi-card__author">
+                    <div class="author-av" style="background: linear-gradient(135deg,#22C55E,#16A34A)">AC</div>
+                    <div class="author-info">
+                        <strong>Ana Clara</strong>
+                        <span>Cliente há 1 ano · Santo André/SP</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testi-card" data-animate="fade-up" style="--delay: 0.3s">
+                <div class="testi-card__stars">★★★★☆</div>
+                <p class="testi-card__text">"A Cesta Família tem excelente custo-benefício. Tem tudo que precisamos pro mês. A embalagem chega muito bem protegida."</p>
+                <div class="testi-card__author">
+                    <div class="author-av" style="background: linear-gradient(135deg,#9333EA,#7C3AED)">JP</div>
+                    <div class="author-info">
+                        <strong>José Pereira</strong>
+                        <span>Cliente há 5 meses · Osasco/SP</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testi-card" data-animate="fade-up" style="--delay: 0.4s">
+                <div class="testi-card__stars">★★★★★</div>
+                <p class="testi-card__text">"Comprei a Cesta Premium para presentear minha mãe e ela adorou! Os produtos são de primeira e a apresentação é linda."</p>
+                <div class="testi-card__author">
+                    <div class="author-av" style="background: linear-gradient(135deg,#F97316,#EA580C)">FS</div>
+                    <div class="author-info">
+                        <strong>Fernanda Santos</strong>
+                        <span>Cliente · São Bernardo/SP</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testi-card" data-animate="fade-up" style="--delay: 0.5s">
+                <div class="testi-card__stars">★★★★★</div>
+                <p class="testi-card__text">"Faço meu pedido pelo site em 5 minutos e no dia seguinte está na minha porta. Simples, prático e confiável. Perfeito!"</p>
+                <div class="testi-card__author">
+                    <div class="author-av" style="background: linear-gradient(135deg,#0EA5E9,#0284C7)">CF</div>
+                    <div class="author-info">
+                        <strong>Carlos Ferreira</strong>
+                        <span>Cliente há 3 meses · Diadema/SP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== DELIVERY SECTION ==================== -->
+<section class="delivery-section section" id="entrega">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-badge section-badge--green">Entrega</div>
+            <h2 class="section-title">Entregamos rápido,<br>onde você estiver</h2>
+        </div>
+        <div class="delivery-section__grid">
+            <div class="delivery-info" data-animate="fade-right">
+                <div class="delivery-feature">
+                    <div class="delivery-feature__icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <div>
+                        <h4>Entrega em até 24h</h4>
+                        <p>Pedidos até as 14h são entregues no próximo dia útil.</p>
+                    </div>
+                </div>
+                <div class="delivery-feature">
+                    <div class="delivery-feature__icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <div>
+                        <h4>Regiões atendidas</h4>
+                        <p>São Paulo, Grande ABC, Guarulhos, Osasco e região.</p>
+                    </div>
+                </div>
+                <div class="delivery-feature">
+                    <div class="delivery-feature__icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                    </div>
+                    <div>
+                        <h4>Frete grátis</h4>
+                        <p>Pedidos acima de R$ 200 com frete gratuito na região central.</p>
+                    </div>
+                </div>
+                <div class="delivery-feature">
+                    <div class="delivery-feature__icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 15a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 4.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 11a16 16 0 0 0 5.91 5.91l.85-.85a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <div>
+                        <h4>Dúvida sobre sua região?</h4>
+                        <p>Consulte disponibilidade pelo WhatsApp em segundos.</p>
+                    </div>
+                </div>
+                <a href="https://wa.me/5517996199450?text=Olá!%20Gostaria%20de%20verificar%20se%20vocês%20entregam%20na%20minha%20região." class="btn btn--primary" target="_blank" rel="noopener" style="margin-top:32px">
+                    Consultar minha região
+                </a>
+            </div>
+            <div class="delivery-zones-card" data-animate="fade-left">
+                <div class="dzc-header">
+                    <h3>Áreas de entrega</h3>
+                    <span class="dzc-badge">Expandindo sempre</span>
+                </div>
+                <div class="dz-list">
+                    <div class="dz-item">
+                        <div class="dz-dot dz-dot--green"></div>
+                        <span class="dz-name">São Paulo (Capital)</span>
+                        <span class="dz-time">Até 24h</span>
+                    </div>
+                    <div class="dz-item">
+                        <div class="dz-dot dz-dot--green"></div>
+                        <span class="dz-name">Grande ABC Paulista</span>
+                        <span class="dz-time">Até 24h</span>
+                    </div>
+                    <div class="dz-item">
+                        <div class="dz-dot dz-dot--green"></div>
+                        <span class="dz-name">Guarulhos</span>
+                        <span class="dz-time">Até 24h</span>
+                    </div>
+                    <div class="dz-item">
+                        <div class="dz-dot dz-dot--green"></div>
+                        <span class="dz-name">Osasco e região</span>
+                        <span class="dz-time">Até 24h</span>
+                    </div>
+                    <div class="dz-item">
+                        <div class="dz-dot dz-dot--yellow"></div>
+                        <span class="dz-name">Interior de SP</span>
+                        <span class="dz-time">Até 48h</span>
+                    </div>
+                    <div class="dz-item">
+                        <div class="dz-dot dz-dot--gray"></div>
+                        <span class="dz-name">Outras regiões</span>
+                        <span class="dz-time">Consultar</span>
+                    </div>
+                </div>
+                <div class="dzc-payment">
+                    <span class="dzc-payment-label">Formas de pagamento</span>
+                    <div class="pay-chips">
+                        <span class="pay-chip">PIX</span>
+                        <span class="pay-chip">Cartão</span>
+                        <span class="pay-chip">Débito</span>
+                        <span class="pay-chip">Dinheiro</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== FINAL CTA ==================== -->
+<section class="cta-final">
+    <div class="cta-final__bg-circles">
+        <div class="cta-circle cta-circle--1"></div>
+        <div class="cta-circle cta-circle--2"></div>
+    </div>
+    <div class="container cta-final__inner">
+        <div class="cta-final__badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+            Faça seu pedido agora
+        </div>
+        <h2 class="cta-final__title">
+            Pronto para receber sua<br>cesta básica em casa?
+        </h2>
+        <p class="cta-final__subtitle">
+            Mais de 1.200 famílias confiam na Cesmar. Seu pedido, entregue em até 24 horas.
+        </p>
+        <div class="cta-final__actions">
+            <a href="#monte-sua-cesta" class="btn btn--primary btn--lg">
+                Montar minha cesta
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="https://wa.me/5517996199450" class="btn btn--white-outline btn--lg" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Falar no WhatsApp
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer" id="contato">
+    <div class="container footer__grid">
+        <div class="footer__brand">
+            <a href="#home" class="logo logo--footer">
+                <div class="logo__icon">
+                    <!-- Versão footer (fundo escuro): C branco + verde + dourado -->
+                    <svg width="38" height="38" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M35 21C35 28.732 28.732 35 21 35C13.268 35 7 28.732 7 21C7 13.268 13.268 7 21 7C25.2 7 28.98 8.86 31.56 11.8" stroke="rgba(255,255,255,0.85)" stroke-width="6.5" stroke-linecap="round" fill="none"/>
+                        <path d="M12 27 Q16 22 21 25 Q26 28 30 23" stroke="#4a9d58" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M17.5 22.5 Q17.5 18 21 18 Q24.5 18 24.5 22.5" stroke="#d4a017" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+                        <rect x="15.5" y="21.5" width="11" height="2" rx="1" fill="#d4a017"/>
+                        <path d="M16 23.5 L17.2 28.5 H24.8 L26 23.5 Z" fill="#d4a017"/>
+                    </svg>
+                </div>
+                <div class="logo__text">
+                    <span class="logo__name">Cesmar</span>
+                    <span class="logo__tagline">Cestas Básicas</span>
+                </div>
+            </a>
+            <p class="footer__desc footer__tagline">Qualidade que <strong>ABASTECE</strong>. Confiança que <strong>FICA</strong>.</p>
+            <p class="footer__desc">Cestas montadas com cuidado, preço justo e entrega garantida para sua família ou empresa.</p>
+            <div class="footer__social">
+                <a href="#" class="social-link" aria-label="Instagram" target="_blank">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Facebook" target="_blank">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+                <a href="https://wa.me/5517996199450" class="social-link" aria-label="WhatsApp" target="_blank">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer__links">
+            <h4>Links rápidos</h4>
+            <ul>
+                <li><a href="#home">Início</a></li>
+                <li><a href="#monte-sua-cesta">Monte sua Cesta</a></li>
+                <li><a href="#diferenciais">Por que a Cesmar</a></li>
+                <li><a href="#empresas">Para Empresas</a></li>
+                <li><a href="#entrega">Entrega</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+            </ul>
+        </div>
+
+        <div class="footer__products">
+            <h4>Monte sua Cesta</h4>
+            <ul>
+                <li><a href="#monte-sua-cesta">Grãos e Cereais</a></li>
+                <li><a href="#monte-sua-cesta">Óleos e Gorduras</a></li>
+                <li><a href="#monte-sua-cesta">Massas e Farinhas</a></li>
+                <li><a href="#monte-sua-cesta">Café e Bebidas</a></li>
+                <li><a href="#monte-sua-cesta">Snacks e Mais</a></li>
+            </ul>
+        </div>
+
+        <div class="footer__contact">
+            <h4>Contato</h4>
+            <div class="fc-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                <a href="https://wa.me/5517996199450" target="_blank">(17) 99619-9450</a>
+            </div>
+            <div class="fc-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <a href="mailto:contato@cesmar.com.br">contato@cesmar.com.br</a>
+            </div>
+            <div class="fc-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>São Paulo — SP</span>
+            </div>
+            <div class="fc-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Seg–Sáb · 8h às 18h</span>
+            </div>
+        </div>
+    </div>
+    <div class="footer__bottom">
+        <div class="container footer__bottom-inner">
+            <span>© 2026 Cesmar. Todos os direitos reservados.</span>
+            <span style="display:inline-flex;align-items:center;gap:5px;">Desenvolvido com <svg width="13" height="13" viewBox="0 0 24 24" fill="#EF4444" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> para você</span>
+        </div>
+    </div>
+</footer>
+
+<!-- ==================== BACKDROP ==================== -->
+<div class="backdrop" id="backdrop"></div>
+
+<!-- ==================== CART SIDEBAR ==================== -->
+<aside class="cart-sidebar" id="cartSidebar" aria-label="Carrinho de compras">
+    <div class="cart-sidebar__header">
+        <h3>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            Seu carrinho
+        </h3>
+        <button class="sidebar-close" id="cartClose" aria-label="Fechar carrinho">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+    </div>
+    <div class="cart-sidebar__items" id="cartItems">
+        <div class="cart-empty" id="cartEmpty">
+            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#CBD5E0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            <p>Seu carrinho está vazio</p>
+            <span>Adicione cestas para continuar</span>
+        </div>
+    </div>
+    <div class="cart-sidebar__footer" id="cartFooter" style="display:none">
+        <div class="cart-summary">
+            <div class="cart-summary__row">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">R$ 0,00</span>
+            </div>
+            <div class="cart-summary__row">
+                <span>Frete</span>
+                <span class="cart-free-shipping" id="cartFreight">A calcular</span>
+            </div>
+            <div class="cart-cep" id="cartCep">
+                <label class="cart-cep__label" for="cepInput">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+                    Calcular entrega
+                </label>
+                <div class="cart-cep__row">
+                    <input type="text" id="cepInput" class="cart-cep__input" placeholder="00000-000" maxlength="9" inputmode="numeric" autocomplete="postal-code">
+                    <button class="cart-cep__btn" id="cepBtn" type="button">Calcular</button>
+                </div>
+                <div class="cart-cep__result" id="cepResult"></div>
+            </div>
+            <div class="cart-summary__row cart-summary__total">
+                <strong>Total</strong>
+                <strong id="cartTotal">R$ 0,00</strong>
+            </div>
+        </div>
+        <button class="btn btn--primary btn--full" id="checkoutBtn">
+            Finalizar pedido
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+        <button class="btn btn--wa btn--full" id="whatsappCheckout">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Finalizar via WhatsApp
+        </button>
+    </div>
+</aside>
+
+<!-- ==================== PRODUCT MODAL ==================== -->
+<div class="modal product-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+    <div class="modal__inner product-modal__inner">
+        <button class="modal__close" id="productModalClose" aria-label="Fechar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <div id="productModalContent"><!-- Rendered by JS --></div>
+    </div>
+</div>
+
+<!-- ==================== CUSTOM BASKET MODAL ==================== -->
+<div class="modal custom-basket-modal" id="customBasketModal" role="dialog" aria-modal="true" aria-labelledby="customBasketTitle">
+    <div class="modal__inner custom-basket-modal__inner">
+        <button class="modal__close" id="customBasketModalClose" aria-label="Fechar montador da cesta">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <div class="custom-basket-modal__shell">
+            <div class="custom-basket-modal__hero">
+                <div>
+                    <div class="section-badge section-badge--green">Monte do seu jeito</div>
+                    <h2 class="custom-basket-modal__title" id="customBasketTitle">Selecione os itens da sua cesta</h2>
+                    <p class="custom-basket-modal__subtitle">Escolha produtos por categoria, acompanhe o subtotal e ganhe até 10% de desconto.</p>
+                </div>
+            </div>
+
+            <div class="cb-discount-bar">
+                <div class="cb-discount-bar__inner">
+                    <div class="cb-discount-bar__text" id="cbDiscountText">Adicione itens e ganhe até 10% de desconto</div>
+                    <div class="cb-discount-bar__tiers">
+                        <span>
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            5% off a partir de R$ 80
+                        </span>
+                        <span>
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            10% off a partir de R$ 150
+                        </span>
+                    </div>
+                    <div class="cb-discount-bar__track">
+                        <div class="cb-discount-bar__fill" id="cbDiscountFill" style="width:0%"></div>
+                        <div class="cb-discount-bar__mark cb-discount-bar__mark--50"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cb-layout">
+                <div class="cb-catalog">
+                    <div class="cb-toolbar">
+                        <div class="cb-cats" id="cbCats">
+                            <button class="cb-cat cb-cat--active" data-cat="all">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                                Todos
+                            </button>
+                            <button class="cb-cat" data-cat="graos">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 22V10"/><line x1="12" y1="3" x2="12" y2="6"/><path d="M12 10C10.5 7.5 8 7 5.5 8.5c2.5.5 4.5 1.5 6.5 4.5"/><path d="M12 10C13.5 7.5 16 7 18.5 8.5c-2.5.5-4.5 1.5-6.5 4.5"/><path d="M12 15C10.5 12.5 8 12 5.5 13.5c2.5.5 4.5 1.5 6.5 4.5"/><path d="M12 15C13.5 12.5 16 12 18.5 13.5c-2.5.5-4.5 1.5-6.5 4.5"/></svg>
+                                Grãos
+                            </button>
+                            <button class="cb-cat" data-cat="oleos">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 3h6"/><path d="M13 3v2.5l3 2.5v11a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V8l3-2.5V3"/><path d="M9.5 14c0-1.5 1.5-2.5 2.5-2.5s2.5 1 2.5 2.5"/></svg>
+                                Óleos
+                            </button>
+                            <button class="cb-cat" data-cat="acucar">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="4" rx="1"/><path d="M5 8l1.5 12h11L19 8"/><path d="M10.5 12.5h3"/><path d="M12 11v3"/></svg>
+                                Açúcar
+                            </button>
+                            <button class="cb-cat" data-cat="massas">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 11c0-4.42 4.03-8 9-8s9 3.58 9 8"/><path d="M3 11l1.8 8H19.2L21 11"/><path d="M8 11v3"/><path d="M12 11v3"/><path d="M16 11v3"/></svg>
+                                Massas
+                            </button>
+                            <button class="cb-cat" data-cat="temperos">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+                                Temperos
+                            </button>
+                            <button class="cb-cat" data-cat="bebidas">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8z"/><line x1="6" y1="2" x2="6" y2="5"/><line x1="10" y1="2" x2="10" y2="5"/><line x1="14" y1="2" x2="14" y2="5"/></svg>
+                                Bebidas
+                            </button>
+                            <button class="cb-cat" data-cat="laticinios">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 2h8"/><path d="M9 2v2.8a4 4 0 0 1-.67 2.22L7 9a4 4 0 0 0-.67 2.22V20a2 2 0 0 0 2 2h7.34a2 2 0 0 0 2-2v-8.78A4 4 0 0 0 17 9l-1.33-1.98A4 4 0 0 1 15 4.8V2"/><line x1="7" y1="15" x2="17" y2="15"/></svg>
+                                Laticínios
+                            </button>
+                            <button class="cb-cat" data-cat="proteinas">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6z"/><path d="M16 17.93a9.77 9.77 0 0 1 0-11.86"/><path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 3.98-.23 7.77 2.27 10.5C7.58 18.03 7 15.6 7 13.33"/></svg>
+                                Proteínas
+                            </button>
+                            <button class="cb-cat" data-cat="snacks">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="9.5" cy="10" r="1" fill="currentColor" stroke="none"/><circle cx="14" cy="9.5" r="1" fill="currentColor" stroke="none"/><circle cx="10" cy="14.5" r="1" fill="currentColor" stroke="none"/><circle cx="14.5" cy="14" r="1" fill="currentColor" stroke="none"/></svg>
+                                Snacks
+                            </button>
+                        </div>
+                        <div class="cb-search-wrap">
+                            <svg class="cb-search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                            <input type="text" class="cb-search-input" id="cbSearchInput" placeholder="Buscar item (ex: arroz, café, leite...)">
+                            <button class="cb-search-clear" id="cbSearchClear" aria-label="Limpar busca" style="display:none">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="cb-items-grid" id="cbItemsGrid">
+                        <!-- Renderizado pelo JavaScript -->
+                    </div>
+                </div>
+
+                <div class="cb-summary-wrap">
+                    <div class="cb-summary" id="cbSummary">
+                        <div class="cb-summary__header">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                            Minha Cesta
+                            <span class="cb-summary__count" id="cbSummaryCount">0 itens</span>
+                        </div>
+                        <div class="cb-summary__empty" id="cbSummaryEmpty">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--cream-3)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                            <p>Nenhum item ainda</p>
+                            <span>Escolha os produtos ao lado</span>
+                        </div>
+                        <div class="cb-summary__items" id="cbSummaryItems" style="display:none"></div>
+                        <div class="cb-summary__pricing" id="cbSummaryPricing" style="display:none">
+                            <div class="cb-price-row">
+                                <span>Subtotal</span>
+                                <span id="cbSubtotal">R$ 0,00</span>
+                            </div>
+                            <div class="cb-price-row cb-price-row--discount" id="cbDiscountRow" style="display:none">
+                                <span id="cbDiscountLabel">Desconto (5%)</span>
+                                <span id="cbDiscountValue">−R$ 0,00</span>
+                            </div>
+                            <div class="cb-price-row cb-price-row--total">
+                                <strong>Total</strong>
+                                <strong id="cbTotal">R$ 0,00</strong>
+                            </div>
+                        </div>
+                        <div class="cb-summary__actions" id="cbSummaryActions" style="display:none">
+                            <button class="btn btn--wa btn--full" id="cbWhatsApp">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Pedir pelo WhatsApp
+                            </button>
+                            <button class="btn btn--outline btn--full" id="cbAddCart">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                                Adicionar ao carrinho
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ==================== CHECKOUT MODAL ==================== -->
+<div class="modal checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-label="Finalizar pedido">
+    <div class="modal__inner checkout-modal__inner">
+        <button class="modal__close" id="checkoutModalClose" aria-label="Fechar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <!-- Steps indicator -->
+        <div class="checkout-steps-header">
+            <div class="csteps" id="checkoutSteps">
+                <div class="cstep cstep--active" data-step="1">
+                    <div class="cstep__num">1</div>
+                    <span class="cstep__label">Resumo</span>
+                </div>
+                <div class="cstep__line"></div>
+                <div class="cstep" data-step="2">
+                    <div class="cstep__num">2</div>
+                    <span class="cstep__label">Seus dados</span>
+                </div>
+                <div class="cstep__line"></div>
+                <div class="cstep" data-step="3">
+                    <div class="cstep__num">3</div>
+                    <span class="cstep__label">Pagamento</span>
+                </div>
+            </div>
+        </div>
+        <form class="checkout-form" id="checkoutForm" novalidate>
+
+            <!-- Panel 1: Resumo -->
+            <div class="checkout-panel" data-panel="1">
+                <div class="checkout-order-summary" id="checkoutOrderSummary"><!-- Rendered by JS --></div>
+                <div class="checkout-panel__nav checkout-panel__nav--single">
+                    <button type="button" class="btn btn--primary btn--full" id="stepNext1">
+                        Continuar com esses itens
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Panel 2: Dados -->
+            <div class="checkout-panel" data-panel="2" style="display:none">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="customerName">Nome completo <span class="req">*</span></label>
+                        <input type="text" id="customerName" placeholder="Seu nome completo" required autocomplete="name">
+                    </div>
+                    <div class="form-group">
+                        <label for="customerPhone">WhatsApp / Telefone <span class="req">*</span></label>
+                        <input type="tel" id="customerPhone" placeholder="(17) 99619-9450" required autocomplete="tel">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="customerAddress">Endereço de entrega <span class="req">*</span></label>
+                    <input type="text" id="customerAddress" placeholder="Rua, número — Bairro — Cidade/UF" required autocomplete="street-address">
+                </div>
+                <div class="form-group">
+                    <label for="customerNotes">Observações</label>
+                    <textarea id="customerNotes" rows="2" placeholder="Ponto de referência, complemento, andar…"></textarea>
+                </div>
+                <div class="checkout-panel__nav">
+                    <button type="button" class="btn btn--outline" id="stepBack2">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+                        Voltar
+                    </button>
+                    <button type="button" class="btn btn--primary" id="stepNext2">
+                        Próximo
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Panel 3: Pagamento -->
+            <div class="checkout-panel" data-panel="3" style="display:none">
+                <div class="form-group">
+                    <label>Forma de pagamento <span class="req">*</span></label>
+                    <div class="payment-options">
+                        <label class="pay-opt">
+                            <input type="radio" name="payment" value="PIX" checked>
+                            <span>PIX</span>
+                        </label>
+                        <label class="pay-opt">
+                            <input type="radio" name="payment" value="Cartão de Crédito">
+                            <span>Crédito</span>
+                        </label>
+                        <label class="pay-opt">
+                            <input type="radio" name="payment" value="Cartão de Débito">
+                            <span>Débito</span>
+                        </label>
+                        <label class="pay-opt">
+                            <input type="radio" name="payment" value="Dinheiro">
+                            <span>Dinheiro</span>
+                        </label>
+                    </div>
+                </div>
+                <p class="checkout-actions__hint">Escolha como deseja concluir o pedido.</p>
+                <div class="checkout-actions">
+                    <button type="submit" class="btn btn--primary btn--full btn--lg">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        Comprar direto no site
+                    </button>
+                    <button type="button" class="btn btn--wa btn--full btn--lg" id="checkoutWhatsAppBtn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        Finalizar via WhatsApp
+                    </button>
+                </div>
+                <div class="checkout-panel__nav checkout-panel__nav--back">
+                    <button type="button" class="btn--ghost-sm" id="stepBack3">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+                        Voltar para dados
+                    </button>
+                </div>
+            </div>
+
+            <!-- Panel 4: Confirmação -->
+            <div class="checkout-panel" data-panel="4" style="display:none">
+                <div class="order-confirm">
+                    <div class="order-confirm__icon">
+                        <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <h3 class="order-confirm__title">Pedido confirmado!</h3>
+                    <div class="order-confirm__number" id="confirmOrderNumber">CES-00000</div>
+                    <p class="order-confirm__msg">Sua cesta está sendo preparada. Entraremos em contato para confirmar a entrega.</p>
+                    <div class="order-confirm__total" id="confirmTotal"></div>
+                    <div class="order-confirm__actions">
+                        <a href="#" class="btn btn--wa btn--full btn--lg" id="confirmWhatsApp" target="_blank" rel="noopener">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                            Acompanhar pelo WhatsApp
+                        </a>
+                        <button type="button" class="btn btn--outline btn--full" id="confirmClose">
+                            Continuar comprando
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+<!-- Toast notification -->
+<div class="toast" id="toast">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+    <span id="toastMsg"></span>
+</div>
+
+<!-- WhatsApp floating button -->
+<a href="https://wa.me/5517996199450" class="wa-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="wa-float__tooltip">Fale conosco!</span>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>

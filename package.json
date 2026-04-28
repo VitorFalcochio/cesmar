@@ -1,0 +1,14 @@
+{
+  "name": "cesmar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site e backend local para pedidos da Cesmar.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.104.1",
+    "dotenv": "^17.4.2"
+  }
+}
