@@ -5,7 +5,10 @@
       "Bash(node -e ' *)",
       "Bash(node server.js)",
       "Bash(curl -s -X POST http://localhost:3000/api/orders -H 'Content-Type: application/json' -d '{\"customer\":{\"name\":\"Teste Silva\",\"phone\":\"\\(17\\) 99999-0000\",\"address\":\"Rua Teste, 123\"},\"payment\":\"PIX\",\"notes\":\"\",\"items\":[{\"id\":1,\"name\":\"Arroz 5kg\",\"qty\":1,\"price\":29.90}]}')",
-      "Bash(node -e \"require\\('dotenv'\\).config\\(\\); console.log\\('OK - env:', !!process.env.SUPABASE_URL\\)\")"
+      "Bash(node -e \"require\\('dotenv'\\).config\\(\\); console.log\\('OK - env:', !!process.env.SUPABASE_URL\\)\")",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git push *)"
     ]
   }
 }
